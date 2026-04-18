@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#1a3a2a"/>
+  <text x="96" y="192" text-anchor="middle" font-family="Georgia,serif" font-size="140" fill="#a8c5a0" font-weight="bold">C</text>
+  <text x="96" y="340" text-anchor="middle" font-family="Georgia,serif" font-size="58" fill="#6a9a78" letter-spacing="2">TRACK</text>
+  <circle cx="96" cy="410" r="16" fill="#4a7a58"/>
+</svg>
